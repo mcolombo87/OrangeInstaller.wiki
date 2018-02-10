@@ -171,4 +171,14 @@ La aplicación cuenta con un archivo LOG (install.log) el cual registra pasos de
 
 > **Nota de Versión: Los datos de accesos a la base se encuentran CIFRADOS, no los modifique. Comunicarse con el Centro de Atención al Cliente de OpenOrange si no logra acceso a la Base de Datos.
 
+## Auto-Update (A partir de la versión 2.5)
+
+A partir de la versión 2.5, OI cuenta con una pequeña aplicación para actualizarse. Al ejecutar el archivo “OIUpdate”, el sistema verificará si hay actualizaciones pendientes, de existir las aplicará automáticamente. En caso de que no existan actualizaciones pendientes, se informará y no hará ninguna acción.
+
+![Auto-Update si existen actualizaciones](https://lh5.googleusercontent.com/TeT-r3gzS8HHnilzXctfspwwHI0BaHf2zfTnWIY5BGjMCmDj21zG5sTFlEabdc3NWCqWHk5EwCj8ZFSZvzt-NU4JWq8r3H8e0mcPB4YNa04lJjw5Ksqc06Lzs4lOzsC6lay7lFMu)
+
+> ***Las actualizaciones se informan en el área de notificación al iniciar la aplicación, se recomienda ejecutar el auto-update en caso de que una nueva versión esté disponible***
+
+https://lh3.googleusercontent.com/Cr3j16pRmr6CbSNk4s3BRDkJyB4yHhCuawFrUQkQIAGq_ves2sLXChSFruNF0Lha8oUlM-BimEd6ueHxhaqe3cKoUQoMBiEhhdhu8k6qsHfNFIM40JVusiySmOMetbQ5D6IEjtr5
+
 `CUALQUIER ERROR INFORME: mcolombo@openorange.com o bien en [https://github.com/mcolombo87/OrangeInstaller/issues](https://github.com/mcolombo87/OrangeInstaller/issues). Gracias por su colaboración!`
