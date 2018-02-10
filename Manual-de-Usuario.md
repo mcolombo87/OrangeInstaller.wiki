@@ -142,27 +142,27 @@ Al confirmar, se comenzará a instalar OpenOrange Software.
 
 El sistema cuenta con un archivo de configuración (conf.cfg), el cual puede ser editado con cualquier editor de texto. En el mismo se almacena la configuración de acceso a la base de datos del instalador y la ruta de instalación por defecto**. A continuación se describen los parámetros de configuración (si no está seguro no se recomienda ningún cambio al archivo, puesto que podría provocar errores en la ejecución).
 
-[database]
+`[database]`
 
-dbEnigne=mysql	Motor de SQL (DBMS en el que corre la base de datos del instalador)
+`dbEnigne=mysql	Motor de SQL (DBMS en el que corre la base de datos del instalador)`
 
-basename=BXCX4N2C4m2A0	Nombre de la BD de la aplicación
+`basename=BXCX4N2C4m2A0	Nombre de la BD de la aplicación`
 
-host=XC2ZKgB0.B00B.K0	Dirección de acceso a la BD de la aplicación
+`host=XC2ZKgB0.B00B.K0	Dirección de acceso a la BD de la aplicación`
 
-port=UUbO	Puerto de acceso a la BD de la aplicación
+`port=UUbO	Puerto de acceso a la BD de la aplicación`
 
-username=X40ZF2gZBN0KK24	Usuario de acceso a la BD
+`username=X40ZF2gZBN0KK24	Usuario de acceso a la BD`
 
-password=aC2Za40ZF2TYU6	Contraseña de Acceso a la BD
+`password=aC2Za40ZF2TYU6	Contraseña de Acceso a la BD`
 
-[System]
+`[System]`
 
-Language=es		Lenguaje del instalador. Los idiomas disponibles son ‘es’ (Español)  y ‘en’ (Ingles)
+`Language=es		Lenguaje del instalador. Los idiomas disponibles son ‘es’ (Español)  y ‘en’ (Ingles)`
 
-DefaultPath=C:\OpenOrange	Ruta de instalación por defecto.*
+`DefaultPath=C:\OpenOrange	Ruta de instalación por defecto.*`
 
-Version=2.X             Versión del software.
+`Version=2.X             Versión del software.`
 
 
 > *Nota: En WINDOWS, la ruta de instalación siempre debe ser absoluta (junto con la unidad) y la carpeta donde se instalará. En LINUX, se definen las carpetas por debajo de la carpeta del usuario (/home/user/MICARPETADEINSTALACION).
