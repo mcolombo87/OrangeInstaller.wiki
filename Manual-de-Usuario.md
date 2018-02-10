@@ -179,6 +179,6 @@ A partir de la versión 2.5, OI cuenta con una pequeña aplicación para actuali
 
 > ***Las actualizaciones se informan en el área de notificación al iniciar la aplicación, se recomienda ejecutar el auto-update en caso de que una nueva versión esté disponible***
 
-https://lh3.googleusercontent.com/Cr3j16pRmr6CbSNk4s3BRDkJyB4yHhCuawFrUQkQIAGq_ves2sLXChSFruNF0Lha8oUlM-BimEd6ueHxhaqe3cKoUQoMBiEhhdhu8k6qsHfNFIM40JVusiySmOMetbQ5D6IEjtr5
+![Auto-Update sin pendientes.](https://lh3.googleusercontent.com/Cr3j16pRmr6CbSNk4s3BRDkJyB4yHhCuawFrUQkQIAGq_ves2sLXChSFruNF0Lha8oUlM-BimEd6ueHxhaqe3cKoUQoMBiEhhdhu8k6qsHfNFIM40JVusiySmOMetbQ5D6IEjtr5)
 
 `CUALQUIER ERROR INFORME: mcolombo@openorange.com o bien en [https://github.com/mcolombo87/OrangeInstaller/issues](https://github.com/mcolombo87/OrangeInstaller/issues). Gracias por su colaboración!`
