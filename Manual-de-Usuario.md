@@ -32,7 +32,7 @@ Puede instalar SVN con el siguiente comando en la terminal (requerirá credencia
 
 ## Instalación.
 
-Para comenzar a usar la aplicación debe dirigirse a la página de descarga https://drive.google.com/drive/folders/0B4CKD2TRMlffUzJXWGZwY0RBUzg. OrangeInstaller no requiere instalación previa, basta con descomprimir la aplicación y ejecutarla* **.
+Para comenzar a usar la aplicación debe dirigirse a la página de descarga https://github.com/mcolombo87/OrangeInstaller/releases una vez ahí usar el enlace a drive y descargar la versión para el sistema operativo que utiliza. OrangeInstaller no requiere instalación previa, basta con descomprimir la aplicación y ejecutarla* **.
 
 *Nota: En linux debe ejecutarse mediante consola, sobre la carpeta descomprimida mediante “./OrangeInstaller”. En distribuciones de Ubuntu puede ejecutarse con doble click sobre “OrangeInstaller”, si no funciona, corroborar que tenga permisos de ejecución.
 
